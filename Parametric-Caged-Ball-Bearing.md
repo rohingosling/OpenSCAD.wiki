@@ -1,5 +1,3 @@
-# Parametric Caged Ball Bearing
-
 **Thingiverse Page:**
 http://www.thingiverse.com/thing:2224678
 
