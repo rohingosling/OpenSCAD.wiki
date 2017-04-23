@@ -1,4 +1,4 @@
-# Parametric Caged Ball Bearing.
+# 3D Printing: OpenSCAD Models
 
 **Thingiverse Page:**
 http://www.thingiverse.com/thing:2224678
